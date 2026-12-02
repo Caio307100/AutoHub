@@ -1,7 +1,9 @@
+import logo from "../../assets/logo.png"
+
 function Header() {
     return(
         <div>
-            <img src="../../assets/logo.png" />
+            <img src={logo}/>
         </div>
     )
 }
