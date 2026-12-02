@@ -1,17 +1,18 @@
-import { BrowserRouter, Routes, Route} from "react-router-dom"
+import { BrowserRouter } from "react-router-dom"
+import Header from "./components/Header"
 
 function App() {
   return (
     <>
-      <header>
-        
-      </header>
-      <main>
+      <BrowserRouter>
+        <Header/>
+        <main>
 
-      </main>
-      <footer>
+        </main>
+        <footer>
 
-      </footer>
+        </footer>
+      </BrowserRouter>
     </>
   )
 }
